@@ -456,6 +456,7 @@ def log_food(data: FoodLogIn, user: User = PatientUser, db: Session = Depends(ge
         calories=data.calories,
         protein_g=data.protein_g,
         water_ml=data.water_ml,
+        logged_at=datetime.now(),
     )
     db.add(row)
     db.commit()
@@ -482,7 +483,7 @@ def delete_food_log(log_id: int, user: User = PatientUser, db: Session = Depends
 
 @router.post("/water", status_code=201)
 def log_water(data: WaterLogIn, user: User = PatientUser, db: Session = Depends(get_db)):
-    m = HealthMetric(patient_id=user.patient_profile.id, metric_type="water_ml", value=float(data.water_ml), unit="ml", source="manual")
+    m = HealthMetric(patient_id=user.patient_profile.id, metric_type="water_ml", value=float(data.water_ml), unit="ml", source="manual", recorded_at=datetime.now())
     db.add(m)
     db.commit()
     return {"id": m.id, "water_ml": data.water_ml, "recorded_at": m.recorded_at}

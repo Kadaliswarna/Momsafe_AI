@@ -4,6 +4,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
+    environment: str = "development"
     database_url: str = "postgresql+psycopg2://momsafe:momsafe@localhost:5432/momsafe"
     jwt_secret: str = "change-me-in-production"
     jwt_algorithm: str = "HS256"
@@ -16,6 +17,7 @@ class Settings(BaseSettings):
     gemini_model: str = "gemini-3.5-flash-lite"
     gemini_timeout_seconds: float = 40.0
     google_client_id: str = ""  # read from GOOGLE_CLIENT_ID in backend/.env
+    upload_dir: str = ""  # optional persistent upload directory for production hosting
 
 
 settings = Settings()

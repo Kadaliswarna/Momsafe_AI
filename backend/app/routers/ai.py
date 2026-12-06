@@ -20,7 +20,8 @@ from ..models import (AIAssessment, DoctorProfile, ExtractedRecord, HealthAlert,
 from ..pregnancy import pregnancy_status
 from ..security import audit, current_user, require_roles
 
-UPLOAD_DIR = Path(__file__).resolve().parents[2] / "uploads" / "reports"
+BUNDLED_REPORTS_DIR = Path(__file__).resolve().parents[2] / "uploads" / "reports"
+UPLOAD_DIR = Path(settings.upload_dir).expanduser() if settings.upload_dir.strip() else BUNDLED_REPORTS_DIR
 MAX_REPORT_BYTES = 10 * 1024 * 1024
 ALLOWED_EXT_MIME = {
     ".pdf": "application/pdf",
@@ -251,6 +252,8 @@ DEMO_REPORT_FILE = "sample-prenatal-report.pdf"
 def create_demo_sample_report(db: Session, patient_id: int) -> MedicalReport:
     """Create a clearly labelled demonstration prenatal lab report for UI testing."""
     pdf_path = UPLOAD_DIR / DEMO_REPORT_FILE
+    if not pdf_path.exists():
+        pdf_path = BUNDLED_REPORTS_DIR / DEMO_REPORT_FILE
     has_pdf = pdf_path.exists()
     rep = MedicalReport(
         patient_id=patient_id,
@@ -396,7 +399,11 @@ def download_report_file(report_id: int, user: User = Depends(require_roles(Role
         if not doc or doc.verification_status != VerificationStatus.approved or not consent or not rep.shared_with_doctors:
             raise HTTPException(403, "You do not have permission to view this report file")
     target = (UPLOAD_DIR / rep.file_path).resolve()
-    if not target.exists() or target.parent != UPLOAD_DIR.resolve():
+    valid_parent = target.parent == UPLOAD_DIR.resolve()
+    if (not target.exists() or not valid_parent) and rep.file_path == DEMO_REPORT_FILE:
+        target = (BUNDLED_REPORTS_DIR / DEMO_REPORT_FILE).resolve()
+        valid_parent = target.parent == BUNDLED_REPORTS_DIR.resolve()
+    if not target.exists() or not valid_parent:
         raise HTTPException(404, "Stored file missing on server")
     return FileResponse(target, media_type=rep.mime_type or "application/octet-stream", filename=f"{rep.title}.{rep.file_type or 'bin'}")
 
