@@ -1,0 +1,4 @@
+The uploaded archive contained compiled frontend assets but not the original React src/ tree or package.json.
+A maintainable frontend source layer has been reconstructed in frontend/src using browser JavaScript + CSS and Vite.
+It connects to the existing FastAPI endpoints. This is a frontend recovery/replacement, not recovery of the missing original React source.
+Run npm install && npm run dev in frontend to start the Vite dev server.

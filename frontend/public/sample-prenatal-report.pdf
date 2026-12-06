@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold >>
+endobj
+6 0 obj
+<< /Length 2428 >>
+stream
+BT
+/F2 15 Tf 1 0 0 1 48 750 Tm (MomSafe Demo Diagnostics Lab - SAMPLE REPORT \(FOR DEMO ONLY\)) Tj
+/F1 10.5 Tf 1 0 0 1 48 726 Tm (Patient: Demo Patient \(Sample Data\)   |   Trimester: 2 \(24 Weeks\)) Tj
+/F1 10.5 Tf 1 0 0 1 48 710 Tm (Report Date: 2026-12-06   |   Sample ID: DEMO-OBG-2026-01) Tj
+/F1 10 Tf 1 0 0 1 48 694 Tm (------------------------------------------------------------------------------) Tj
+/F2 12 Tf 1 0 0 1 48 672 Tm (COMPLETE BLOOD COUNT \(CBC\) & PRENATAL SCREENING) Tj
+/F2 10 Tf 1 0 0 1 48 650 Tm (Test Name                      Result        Unit          Reference Range       Status) Tj
+/F1 10 Tf 1 0 0 1 48 638 Tm (------------------------------------------------------------------------------) Tj
+/F1 10 Tf 1 0 0 1 48 620 Tm (Hemoglobin \(Hb\)                10.6          g/dL          11.0 - 14.0           LOW) Tj
+/F1 10 Tf 1 0 0 1 48 602 Tm (Red Blood Cell \(RBC\) Count     3.9           mill/uL       3.8 - 5.2             Normal) Tj
+/F1 10 Tf 1 0 0 1 48 584 Tm (Hematocrit \(PCV\)               32.5          %             33.0 - 44.0           LOW) Tj
+/F1 10 Tf 1 0 0 1 48 566 Tm (White Blood Cell \(WBC\) Count   8,400         /uL           4,000 - 11,000        Normal) Tj
+/F1 10 Tf 1 0 0 1 48 548 Tm (Platelet Count                 235,000       /uL           150,000 - 450,000     Normal) Tj
+/F1 10 Tf 1 0 0 1 48 530 Tm (------------------------------------------------------------------------------) Tj
+/F2 12 Tf 1 0 0 1 48 508 Tm (PRENATAL METABOLIC & THYROID PANEL) Tj
+/F1 10 Tf 1 0 0 1 48 488 Tm (Fasting Blood Glucose          86            mg/dL         70 - 95               Normal) Tj
+/F1 10 Tf 1 0 0 1 48 470 Tm (TSH \(Thyroid Stimulating\)      2.1           mIU/L         0.2 - 3.0             Normal) Tj
+/F1 10 Tf 1 0 0 1 48 452 Tm (Serum Ferritin                 18            ng/mL         15 - 150              Normal) Tj
+/F1 10 Tf 1 0 0 1 48 434 Tm (Vitamin D \(25-OH\)              34            ng/mL         30 - 100              Normal) Tj
+/F1 10 Tf 1 0 0 1 48 416 Tm (------------------------------------------------------------------------------) Tj
+/F1 10 Tf 1 0 0 1 48 394 Tm (Lab Notes: Mild physiological anemia is common in the second trimester.) Tj
+/F1 10 Tf 1 0 0 1 48 378 Tm (Discuss iron-rich nutrition or supplementation with your obstetrician.) Tj
+/F1 9.5 Tf 1 0 0 1 48 354 Tm (Disclaimer: Demonstration sample report only - not real patient data.) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000319 00000 n 
+0000000392 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2871
+%%EOF

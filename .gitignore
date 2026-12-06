@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+dist/
+.env
+*.db
+__pycache__/
+.pytest_cache/
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/reports/
+backend/uploads/reports/*
+!backend/uploads/reports/sample-prenatal-report.pdf
